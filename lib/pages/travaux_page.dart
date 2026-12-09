@@ -1,6 +1,8 @@
+import 'details_travail_page.dart';
+import 'ajout_travail_page.dart';
+
 import 'package:flutter/material.dart';
 
-import 'ajout_travail_page.dart';
 import '../services/data_service.dart';
 
 class TravauxPage extends StatefulWidget {
@@ -64,6 +66,21 @@ class _TravauxPageState extends State<TravauxPage> {
                   margin: const EdgeInsets.all(10),
 
                   child: ListTile(
+                    onTap: () async {
+                      final resultat = await Navigator.push<bool>(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) =>
+                              DetailsTravailPage(travail: travail),
+                        ),
+                      );
+
+                      if (!mounted) return;
+
+                      if (resultat == true) {
+                        setState(() {});
+                      }
+                    },
                     leading: Icon(
                       travail.termine ? Icons.check_circle : Icons.assignment,
                       color: travail.termine ? Colors.green : Colors.orange,
