@@ -15,7 +15,12 @@ class MyApp extends StatelessWidget {
       title: 'Student Manager',
       debugShowCheckedModeBanner: false,
 
-      theme: ThemeData(primarySwatch: Colors.indigo, useMaterial3: true),
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+        scaffoldBackgroundColor: const Color(0xFFF1F5F9),
+        fontFamily: 'Roboto',
+      ),
 
       home: const MenuPage(),
     );

@@ -36,9 +36,10 @@ class AccueilPage extends StatelessWidget {
 
             Expanded(
               child: GridView.count(
-                crossAxisCount: 2,
-                crossAxisSpacing: 12,
-                mainAxisSpacing: 12,
+                crossAxisCount: MediaQuery.sizeOf(context).width >= 800 ? 4 : 2,
+                crossAxisSpacing: 15,
+                mainAxisSpacing: 15,
+                childAspectRatio: 1.3,
                 children: [
                   carte('Modules', nbModules, Icons.menu_book, Colors.blue),
 
