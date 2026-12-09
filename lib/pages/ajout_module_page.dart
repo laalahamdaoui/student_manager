@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import '../models/module.dart';
 import '../services/data_service.dart';
 
@@ -7,7 +6,8 @@ class AjoutModulePage extends StatefulWidget {
   const AjoutModulePage({super.key});
 
   @override
-  State<AjoutModulePage> createState() => _AjoutModulePageState();
+  State<AjoutModulePage> createState() =>
+      _AjoutModulePageState();
 }
 
 class _AjoutModulePageState extends State<AjoutModulePage> {
@@ -24,7 +24,10 @@ class _AjoutModulePageState extends State<AjoutModulePage> {
         }
       }
 
-      final module = Module(id: nouvelId, nom: nomController.text.trim());
+      final module = Module(
+        id: nouvelId,
+        nom: nomController.text.trim(),
+      );
 
       DataService.modules.add(module);
 
@@ -55,13 +58,20 @@ class _AjoutModulePageState extends State<AjoutModulePage> {
 
           child: Column(
             children: [
-              const Icon(Icons.menu_book, size: 80, color: Colors.indigo),
+              const Icon(
+                Icons.menu_book,
+                size: 80,
+                color: Colors.indigo,
+              ),
 
               const SizedBox(height: 20),
 
               const Text(
                 'Nouveau module',
-                style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
+                style: TextStyle(
+                  fontSize: 25,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
 
               const SizedBox(height: 30),
@@ -75,7 +85,8 @@ class _AjoutModulePageState extends State<AjoutModulePage> {
                 ),
 
                 validator: (value) {
-                  if (value == null || value.trim().isEmpty) {
+                  if (value == null ||
+                      value.trim().isEmpty) {
                     return 'Veuillez saisir un nom';
                   }
                   return null;
@@ -91,7 +102,9 @@ class _AjoutModulePageState extends State<AjoutModulePage> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.indigo,
                   foregroundColor: Colors.white,
-                  minimumSize: const Size(double.infinity, 50),
+                  minimumSize: const Size(
+                    double.infinity, 50,
+                  ),
                 ),
               ),
             ],
