@@ -46,10 +46,12 @@ class _ModulesPageState extends State<ModulesPage> {
     if (!mounted) return;
 
     if (nouveauNom != null && nouveauNom.isNotEmpty) {
-      setState(() {
-        module.nom = nouveauNom;
-      });
-    }
+  setState(() {
+    module.nom = nouveauNom;
+  });
+
+  await DataService.sauvegarder();
+}
   }
 
   @override

@@ -54,7 +54,7 @@ class _DetailsTravailPageState extends State<DetailsTravailPage> {
     }
   }
 
-  void modifierTravail() {
+  Future<void> modifierTravail() async {
     if (!formKey.currentState!.validate()) return;
 
     widget.travail.titre = titreController.text.trim();
@@ -63,6 +63,10 @@ class _DetailsTravailPageState extends State<DetailsTravailPage> {
     widget.travail.termine = termine;
     widget.travail.moduleId = moduleId;
     widget.travail.dateLimite = dateLimite;
+
+    await DataService.sauvegarder();
+
+    if (!mounted) return;
 
     Navigator.pop(context, true);
   }
@@ -92,6 +96,11 @@ class _DetailsTravailPageState extends State<DetailsTravailPage> {
 
     if (confirmation == true) {
       DataService.travaux.remove(widget.travail);
+
+      await DataService.sauvegarder();
+
+      if (!mounted) return;
+
       Navigator.pop(context, true);
     }
   }

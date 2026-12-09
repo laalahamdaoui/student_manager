@@ -1,8 +1,13 @@
 import 'package:flutter/material.dart';
 
+import 'services/data_service.dart';
 import 'widgets/menu_page.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await DataService.charger();
+
   runApp(const MyApp());
 }
 

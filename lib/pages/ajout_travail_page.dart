@@ -36,7 +36,7 @@ class _AjoutTravailPageState extends State<AjoutTravailPage> {
     }
   }
 
-  void ajouterTravail() {
+  Future<void> ajouterTravail() async {
     if (!formKey.currentState!.validate()) return;
 
     if (dateLimite == null) {
@@ -64,7 +64,11 @@ class _AjoutTravailPageState extends State<AjoutTravailPage> {
 
     DataService.travaux.add(travail);
 
-    Navigator.pop(context, true);
+await DataService.sauvegarder();
+
+if (!mounted) return;
+
+Navigator.pop(context, true);
   }
 
   @override
