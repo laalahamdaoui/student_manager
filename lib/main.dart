@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'pages/modules_page.dart';
+import 'pages/travaux_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
       title: 'Student Manager',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(primarySwatch: Colors.indigo, useMaterial3: true),
-      home: const ModulesPage(),
+      home: const TravauxPage(),
     );
   }
 }
