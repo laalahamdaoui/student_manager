@@ -170,6 +170,10 @@ Student Manager propose une solution simple et pratique pour organiser les trava
 **📌 Remarque
 L’application Student Manager est également accessible en ligne depuis un ordinateur ou un téléphone, sans installation préalable, en utilisant le lien suivant :
 
-🔗 Accéder à l’application Student Manager **
+🔗 [Accéder à l’application Student Manager **](https://laalahamdaoui.github.io/student_manager/)
+
+
+<img width="923" height="469" alt="Capture d’écran 2026-12-11 225036" src="https://github.com/user-attachments/assets/765e0376-0a22-4c12-a484-fd2e548fa8ba" />
+
 
 **Réalisé par : Laala Hamdaoui**  
