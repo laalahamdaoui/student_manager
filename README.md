@@ -18,7 +18,6 @@ L’objectif est de faciliter l’organisation et le suivi des activités scolai
 - Visual Studio Code
 - Git et GitHub
 - SharedPreferences
-- JSON
 - Google Chrome
 
 ## 3. 📁 Architecture du projet
@@ -168,5 +167,9 @@ Ce projet m’a permis de mettre en pratique les connaissances acquises durant l
 Student Manager propose une solution simple et pratique pour organiser les travaux scolaires et suivre leurs dates limites.
 
 ---
+**📌 Remarque
+L’application Student Manager est également accessible en ligne depuis un ordinateur ou un téléphone, sans installation préalable, en utilisant le lien suivant :
+
+🔗 Accéder à l’application Student Manager **
 
 **Réalisé par : Laala Hamdaoui**  
